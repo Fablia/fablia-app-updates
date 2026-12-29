@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0-27",
-  "build": 27,
-  "url": "https://github.com/Fablia/fablia-app-updates/releases/download/n1-017790a0f7c1-1.0.0-27/bundle.zip",
-  "checksum": "96c7f05de6df54e4f69e71e54a6780acd1a56c8681b2619ea23ffad488f985a2",
-  "commit": "471d7e10149b172ee7c950acf11d9b3ad79b6811",
-  "publishedAt": "2026-12-19T16:01:48Z"
+  "version": "1.0.0-29",
+  "build": 29,
+  "url": "https://github.com/Fablia/fablia-app-updates/releases/download/n1-017790a0f7c1-1.0.0-29/bundle.zip",
+  "checksum": "3c784e01e951aa42f6dcae8bf3d928849b845d165a795487f0ade86b1567d51c",
+  "commit": "fd8e6f0e14184b2bba779e3e5a428baeb435e61f",
+  "publishedAt": "2026-12-29T00:16:07Z"
 }
